@@ -30,7 +30,7 @@ Yinhao Wu<sup>1</sup>, Chu Chen<sup>2</sup>, Sheng Zhou<sup>3,&#42;</sup>, Haiqi
 
 ## Main Results
 
-| Dataset | Method | MAE $\downarrow$ | RMSE $\downarrow$ | MAPE (%) $\downarrow$ | $R^2$ $\uparrow$ |
+| Dataset | Method | MAE ↓ | RMSE ↓ | MAPE (%) ↓ | R<sup>2</sup> ↑ |
 |---|---|:---:|:---:|:---:|:---:|
 | **EchoNet-Dynamic** ($n=1,277$) | **CyclePair-EF (Ours)** | **3.65** | **4.79** | **7.62** | **0.85** |
 | **EchoNet-Pediatric** ($n=368$) | **CyclePair-EF (Ours)** | **3.86** | **5.34** | **8.11** | **0.79** |
