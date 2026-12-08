@@ -7,6 +7,8 @@ Yinhao Wu<sup>1</sup>, Chu Chen<sup>2</sup>, Sheng Zhou<sup>3,&#42;</sup>, Haiqi
 <sup>1</sup>The University of Texas at Arlington &nbsp;|&nbsp; <sup>2</sup>University of Cambridge &nbsp;|&nbsp; <sup>3</sup>King Abdullah University of Science and Technology  
 <sup>&#42;</sup>Corresponding authors.
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.11489-b31b1b.svg)](https://arxiv.org/abs/2612.11489)
+
 ---
 
 ## Overview
@@ -72,7 +74,8 @@ CyclePair-EF/
 @article{wu2026cyclepairef,
   title   = {CyclePair-EF: Cardiac Cycle-Aware Prototype Reasoning over Ventricular Volume Changes for Left Ventricular Ejection Fraction Estimation},
   author  = {Wu, Yinhao and Chen, Chu and Zhou, Sheng and Li, Haiqing and Xu, Jian and Ma, Hehuan and Huang, Junzhou},
-  journal = {arXiv preprint},
-  year    = {2026}
+  journal = {arXiv preprint arXiv:2612.11489},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.11489}
 }
 ```
